@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.13"
+  version: "0.2.14"
 
 package:
   name: fastspec
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastspec/fastspec-${{ version }}.tar.gz
-  sha256: c554f382540ad36655e935af97331330c39676c5632c9725c92a18e9955f37ee
+  sha256: 116dff8f4601f755cb8943540a57242fd999b4ce945d759f6ef781dd9cb987be
 
 build:
   number: 0
