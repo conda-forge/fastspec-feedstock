@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.16"
+  version: "0.2.17"
 
 package:
   name: fastspec
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastspec/fastspec-${{ version }}.tar.gz
-  sha256: eec6aa6b4647c5a8c23d1ed4793d742977074f027056af5aa721f80abedd3cdc
+  sha256: efbdf95f873d022f4d35d9bd96f2a9c8720b7434e3d76b461e55152d7579d14b
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.21
+    - fastcore >=2.3.30
     - fasttransport >=0.0.5
 
 tests:
