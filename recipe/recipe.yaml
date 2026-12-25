@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.30
+    - fastcore >=2.3.33
     - fasttransport >=0.0.5
 
 tests:
