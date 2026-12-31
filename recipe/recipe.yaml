@@ -24,7 +24,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastcore >=2.3.33
-    - fasttransport >=0.0.5
+    - fasttransport >=0.0.9
 
 tests:
   - python:
